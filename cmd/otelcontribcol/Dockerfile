@@ -2,7 +2,7 @@ ARG APP_ROOT=/app
 
 # skopeo list-tags docker://golang | jq -r '.Tags[]' | grep -E '^[0-9]+\.[0-9]+.[0-9]+-alpine' | sort -V
 # skopeo inspect --raw docker://golang:1.27.2-alpine3.24 | sha256sum
-FROM golang:1.27.3-alpine3.24@sha256:f92b6ef800e499660581efdabdf25d9d817a9d124eaf900924f0504e7e27e12d AS builder
+FROM golang:1.27.5-alpine3.24@sha256:b06f2e2c1335c73a9a528db388690cf5190e2d93d1352bfe962ddd2cfc21b968 AS builder
 ARG APP_ROOT
 WORKDIR ${APP_ROOT}
 
