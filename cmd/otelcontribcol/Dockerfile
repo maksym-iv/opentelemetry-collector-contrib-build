@@ -14,7 +14,7 @@ RUN builder --config cmd/otelcontribcol/builder-config.yaml --verbose
 
 # skopeo list-tags docker://alpine | jq -r '.Tags[]' | grep -E '^[0-9]+\.[0-9]+.[0-9]+' | sort -V
 # skopeo inspect --raw docker://alpine:3.24.4 | sha256sum
-FROM alpine:3.24.4@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf AS runner
+FROM alpine:3.25.1@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e AS runner
 ARG APP_ROOT
 ARG USER_UID=10001
 ARG USER_GID=10001
